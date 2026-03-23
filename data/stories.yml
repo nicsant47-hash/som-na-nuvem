@@ -1,0 +1,38 @@
+version: "3.1"
+
+stories:
+  - story: cumprimento e problema
+    steps:
+      - intent: cumprimentar
+      - action: utter_cumprimentar
+      - intent: relatar_problema
+      - action: action_fornecer_suporte
+
+  - story: problema direto
+    steps:
+      - intent: relatar_problema
+      - action: action_fornecer_suporte
+
+  - story: solicitar atendente
+    steps:
+      - intent: solicitar_atendente
+      - action: utter_encaminhar_atendente
+
+  - story: cumprimento e atendente
+    steps:
+      - intent: cumprimentar
+      - action: utter_cumprimentar
+      - intent: solicitar_atendente
+      - action: utter_encaminhar_atendente
+
+  - story: despedida
+    steps:
+      - intent: despedir
+      - action: utter_despedir
+
+  - story: problema e despedida
+    steps:
+      - intent: relatar_problema
+      - action: action_fornecer_suporte
+      - intent: despedir
+      - action: utter_despedir

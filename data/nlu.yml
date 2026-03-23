@@ -1,0 +1,76 @@
+version: "3.1"
+
+nlu:
+  - intent: cumprimentar
+    examples: |
+      - oi
+      - olá
+      - boa tarde
+      - boa noite
+      - bom dia
+      - oi tudo bem
+      - olá, preciso de ajuda
+      - hey
+      - oi, pode me ajudar?
+
+  - intent: despedir
+    examples: |
+      - tchau
+      - até logo
+      - obrigado
+      - obrigada
+      - valeu
+      - até mais
+      - foi isso, obrigado
+      - obrigado pela ajuda
+      - pode encerrar
+
+  - intent: relatar_problema
+    examples: |
+      - não consigo acessar minha conta
+      - esqueci minha senha
+      - não lembro meu login
+      - quero mudar meu plano
+      - quero cancelar minha assinatura
+      - quero fazer upgrade do plano
+      - o aplicativo não abre
+      - o app trava
+      - o aplicativo não funciona
+      - música não toca
+      - não consigo ouvir música
+      - está dando erro no app
+      - problema com pagamento
+      - meu cartão foi recusado
+      - cobrança indevida
+      - fui cobrado errado
+      - não consigo baixar músicas
+      - modo offline não funciona
+      - minha playlist sumiu
+      - perdi minhas playlists
+
+  - intent: solicitar_atendente
+    examples: |
+      - quero falar com um atendente
+      - preciso de um humano
+      - me transfere para um atendente
+      - quero suporte humano
+      - falar com pessoa real
+      - atendente humano por favor
+      - não quero falar com robô
+
+  - lookup: problema
+    examples: |
+      - acesso
+      - senha
+      - login
+      - plano
+      - cancelamento
+      - upgrade
+      - aplicativo
+      - app
+      - pagamento
+      - cobrança
+      - download
+      - offline
+      - playlist
+      - música

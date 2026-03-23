@@ -1,0 +1,22 @@
+version: "3.1"
+
+rules:
+  - rule: cumprimentar sempre
+    steps:
+      - intent: cumprimentar
+      - action: utter_cumprimentar
+
+  - rule: despedir sempre
+    steps:
+      - intent: despedir
+      - action: utter_despedir
+
+  - rule: encaminhar atendente sempre
+    steps:
+      - intent: solicitar_atendente
+      - action: utter_encaminhar_atendente
+
+  - rule: fallback
+    steps:
+      - intent: nlu_fallback
+      - action: utter_fallback

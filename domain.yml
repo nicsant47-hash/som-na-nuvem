@@ -1,0 +1,40 @@
+version: "3.1"
+
+intents:
+  - cumprimentar
+  - despedir
+  - relatar_problema
+  - solicitar_atendente
+
+entities:
+  - problema
+
+slots:
+  problema:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: problema
+
+responses:
+  utter_cumprimentar:
+    - text: "Olá! Bem-vindo ao suporte da Som na Nuvem 🎵 Como posso te ajudar hoje?"
+
+  utter_despedir:
+    - text: "Foi um prazer te ajudar! Qualquer dúvida, estou por aqui. Até mais! 👋"
+
+  utter_pedir_problema:
+    - text: "Por favor, me conte qual é o seu problema. Por exemplo: 'não consigo acessar minha conta', 'quero mudar meu plano' ou 'o aplicativo não funciona'."
+
+  utter_encaminhar_atendente:
+    - text: "Entendido! Vou te encaminhar para um atendente humano. Por favor, aguarde um momento... 👨‍💻"
+
+  utter_fallback:
+    - text: "Desculpe, não entendi. Pode reformular? Se preferir, posso te encaminhar para um atendente humano."
+
+actions:
+  - action_fornecer_suporte
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
